@@ -1,2 +1,1 @@
-# tp1-open-science
-Analyse de courbes de croissance bactérienne
+Courbe de croissance bactérienne
