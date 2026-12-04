@@ -1,1 +1,6 @@
-Courbe de croissance bactérienne
+# tp1-open-science
+Analyse de courbe de croissance bactérienne
+Courbes de croissance bactérienne
+Objectif Analyse de courbe de croissance bactérienne
+Description Les données sont enregistrées dans un fichier CSV nommé croissance.csv. Elles correspondent aux mesures horaires de densité optique à 600 nm (DO600) pendant 12 heures. Ces mesures permettent d'observer l'évolution de la population bactérienne au cours du temps et d'identifier les différentes phases de croissance.
+Luwehadoumdene Deborah Deborah235-Tchad licence MIT
